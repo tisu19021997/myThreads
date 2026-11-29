@@ -1,0 +1,22 @@
+Morning Spark · Sunday, November 29 · Ed. 101
+Three handles. None of them is gripping harder.
+
+─────────────────
+01 · Most career advice is a driving force aimed at a field it refuses to name
+John Cutler × Kurt Lewin
+Cutler's case is that corporate self-improvement advice blends spirituality, career coaching and business objectives until every tension at work reads as a personal defect. Only one of his five modes, going in circles, is actually stuckness, and recognising you are stuck does not mean you were wrong about what is keeping you there. Lewin's field theory says behaviour is a function of person and environment, held in place by driving and restraining forces, and that pushing harder on the person raises tension while the level snaps back. The question is which restraint you removed, not how much resolve you found.
+→ https://cutlefish.substack.com/p/tbm-453-how-to-get-unstuck-without
+
+─────────────────
+02 · The better image model lost to the model that hands you a file you can open
+Simon Willison × David Pye
+Willison's case is that text models writing SVG, HTML, canvas or Blender scripts now beat dedicated image models for most of what he needs, because the output is a file: the text is text, it opens in Illustrator, and the next edit touches one element instead of rolling the dice again. Bitmap models still own photorealism, and still glitch on zoom, draw type instead of setting it, and arrive flat. Pye's distinction is the one underneath. Risk-work puts the result at stake while you make it; certainty fixes the design so you can reproduce it and change one thing deliberately. For anything you intend to revise, ask for the source, not the picture.
+→ https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/
+
+─────────────────
+03 · Documentation started getting written the moment the writer became its first reader
+Harrer and Wider × Mancur Olson
+Harrer and Wider point out that the automated half of a data contract -- schema, quality rules, service levels -- gets filled out with care, while the prose half is neglected, because only humans read it. Agents break that, since a human who distrusts data hesitates or asks the owner, and an agent treats every value as truth, so a vague description ships as a confidently wrong pipeline. Olson's rule is that collective goods only get produced when contributing carries a private benefit. The agent is that benefit. The person who writes the description is now its first reader.
+→ https://martinfowler.com/articles/data-contracts.html
+
+Full styled card → open the session.
