@@ -1,0 +1,88 @@
+<!DOCTYPE html><html lang="en" data-lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Morning Spark — Dec 1</title><style>
+:root{--paper:#EFEDE7;--ink:#1A1A18;--muted:#8C887E;--hair:#D6D3C9;--accent:#FF4A00;--card:#F6F5F1}
+*{box-sizing:border-box;margin:0;padding:0}html{-webkit-text-size-adjust:100%}
+body{background:var(--paper);color:var(--ink);font-family:"Helvetica Neue",Helvetica,Arial,-apple-system,system-ui,sans-serif;line-height:1.5;-webkit-font-smoothing:antialiased;padding:0 0 76px}
+.wrap{max-width:640px;margin:0 auto;padding:0 24px}
+.label{font-family:ui-monospace,"SF Mono","JetBrains Mono",Menlo,monospace;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+header{padding:32px 0 0}.brandrow{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.brand{font-weight:800;font-size:15px;letter-spacing:.01em;text-transform:uppercase}.brand .d{color:var(--accent)}
+.endrow{display:flex;align-items:center;gap:12px}
+.langs{display:flex;border:1px solid var(--hair);border-radius:2px;overflow:hidden}
+.langs button{font-family:ui-monospace,"SF Mono",Menlo,monospace;font-size:11px;letter-spacing:.12em;text-transform:uppercase;padding:5px 9px;background:transparent;color:var(--muted);border:0;cursor:pointer;line-height:1}
+.langs button+button{border-left:1px solid var(--hair)}
+.langs button[aria-pressed="true"]{background:var(--ink);color:var(--paper)}
+.langs button:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
+.meta{margin-top:7px}.bar{height:5px;background:var(--ink);margin-top:16px;position:relative}
+.bar::after{content:"";position:absolute;left:0;top:0;height:100%;width:36%;background:var(--accent)}
+.intro{padding:20px 0 4px}.intro .label{color:var(--ink)}
+.spark{padding:34px 0;border-top:1px solid var(--hair)}.spark:first-of-type{border-top:none}
+.snum{display:flex;align-items:baseline;gap:13px;margin-bottom:16px}
+.snum .n{font-family:ui-monospace,Menlo,monospace;font-size:13px;font-weight:700;color:var(--accent)}
+.snum .t{font-family:ui-monospace,Menlo,monospace;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+.eq .term{padding:12px 0;border-top:1px solid var(--hair)}.eq .term:first-child{border-top:none}
+.eq .who{font-family:ui-monospace,Menlo,monospace;font-size:12px;letter-spacing:.14em;text-transform:uppercase}
+.eq .what{font-size:17px;margin-top:4px;color:#3a3934;line-height:1.5}
+.eq .op{font-family:ui-monospace,Menlo,monospace;font-size:19px;font-weight:700;color:var(--accent);padding:6px 0}
+.result{margin-top:14px;padding-top:18px;border-top:3px solid var(--ink)}
+.result .r{font-size:clamp(20px,5vw,25px);line-height:1.32;font-weight:700;letter-spacing:-.01em}
+.result .r u{text-decoration:none;background:linear-gradient(180deg,transparent 60%,rgba(255,74,0,.28) 60%)}
+.tickline{margin-top:20px;padding:14px 0 4px 18px;border-left:3px solid var(--accent)}
+.tickline .label{color:var(--accent);display:block;margin-bottom:7px}
+.tickline p{font-size:17px;line-height:1.5;font-weight:500}.tickline p b{font-weight:800}
+.src-link{font-family:ui-monospace,Menlo,monospace;font-size:11px;letter-spacing:.06em;margin-top:16px}
+.src-link a{color:var(--accent);text-decoration:none}.src-link a:hover{text-decoration:underline}
+.ednav{display:flex;align-items:stretch;gap:8px;margin-top:26px;padding-top:20px;border-top:1px solid var(--hair)}
+.ednav .pn,.ednav .all{font-family:ui-monospace,'SF Mono',Menlo,monospace;font-size:11px;letter-spacing:.1em;text-transform:uppercase;text-decoration:none;border:1px solid var(--hair);padding:10px 12px;color:var(--ink);display:flex;align-items:center;gap:9px;line-height:1.5}
+.ednav .all{flex:1;justify-content:center;color:var(--muted)}
+.ednav .next{flex-direction:row-reverse}
+.ednav .ar{color:var(--accent);font-size:14px}
+.ednav .dt{color:var(--muted);letter-spacing:.06em}
+.ednav [data-l="vi"]{text-transform:none;letter-spacing:.01em;font-family:"Helvetica Neue",Helvetica,Arial,-apple-system,system-ui,sans-serif;font-size:12px}
+.ednav a:hover{border-color:var(--accent)}.ednav a:hover .dt{color:var(--ink)}
+.ednav .off{opacity:.3;padding:10px 12px;border:1px solid var(--hair);color:var(--muted)}
+footer{padding-top:30px;border-top:1px solid var(--hair);margin-top:8px}footer .label{line-height:1.9}footer a{color:var(--muted);text-decoration:underline}
+[data-l]{display:none}
+:root[data-lang="en"] [data-l="en"],:root[data-lang="vi"] [data-l="vi"]{display:inline}
+</style></head><body><div class="wrap">
+<header><div class="brandrow"><div class="brand">Morning Spark<span class="d">.</span></div>
+<div class="endrow"><div class="langs"><button type="button" data-set="en" aria-pressed="true">EN</button><button type="button" data-set="vi" aria-pressed="false">VI</button></div><div class="label">Ed. 103</div></div></div>
+<div class="meta label">Tuesday, December 1, 2026 &nbsp;/&nbsp; <span data-l="en">three collisions</span><span data-l="vi">ba va chạm</span></div><div class="bar"></div></header>
+<div class="intro"><span class="label"><span data-l="en">Signal over noise — three ideas to carry today</span><span data-l="vi">Tín hiệu thay vì tiếng ồn — ba ý tưởng mang theo hôm nay</span></span></div>
+<div class="spark"><div class="snum"><span class="n">01</span><span class="t"><span data-l="en">THE MISSING CART</span><span data-l="vi">GIỎ HÀNG BỊ BỎ SÓT</span></span></div>
+<div class="eq"><div class="term"><div class="who">Ben Thompson</div><div class="what"><span data-l="en">Stripe called Black Friday the busiest agentic day yet: spend up 95 per cent on the previous Friday, 49 per cent more shoppers, a third of them buying through an agent for the first time. None of Thompson&#x27;s own agent-driven purchases are in that number, because he clicked Buy himself. Every definition on offer indexes on the transaction; the part that matters is cart construction, and the agent he wants filling the cart is the one that helped him define the problem. Requirements are not inputs to the purchase, they are outputs of the work.</span><span data-l="vi">Stripe gọi Black Friday là ngày agentic đông nhất từ trước tới giờ: chi tiêu tăng 95 phần trăm so với thứ Sáu tuần trước, số người mua qua agent tăng 49 phần trăm, một phần ba là lần đầu. Nhưng không đồng nào Thompson mua qua agent nằm trong con số đó, vì anh tự bấm Buy. Mọi định nghĩa đang đặt hết vào transaction, còn phần đáng giá là cart construction: agent anh muốn xếp giỏ hàng chính là agent đã giúp anh hiểu bài toán. Requirement không phải input của cú mua, nó là output của cả quá trình làm.</span></div></div>
+<div class="op">+</div><div class="term"><div class="who">Simon Kuznets</div><div class="what"><span data-l="en">Kuznets built the US national accounts and then spent decades warning that the account is not the thing. National income measures what passes through the market in a form the ledger can record, and whatever sits outside that form is handled as if it never happened.</span><span data-l="vi">Kuznets dựng ra hệ thống national accounts của Mỹ, rồi dành mấy chục năm cảnh báo rằng sổ sách không phải hiện thực. Thu nhập quốc dân chỉ đếm những gì đi qua thị trường ở dạng mà sổ ghi được, phần nằm ngoài dạng đó bị xử lý như thể chưa từng xảy ra.</span></div></div>
+<div class="op">=</div><div class="result"><div class="r"><span data-l="en">The agentic-commerce meter is bolted to the one step a human still performs. The weeks of specifying, the cart assembled across eight suppliers, all of it is off-ledger, so the category will read as stalled <u>right up to the moment the click goes away</u>.</span><span data-l="vi">Cái đồng hồ đo agentic commerce đang bắt vít vào đúng bước duy nhất còn lại cho con người. Mấy tuần đặc tả, cái giỏ ghép từ tám nhà cung cấp, tất cả nằm ngoài sổ, nên ngành này sẽ trông như giậm chân tại chỗ <u>cho tới đúng lúc cú click biến mất</u>.</span></div></div></div>
+<div class="tickline"><span class="label"><span data-l="en">The tick</span><span data-l="vi">Câu hỏi trong ngày</span></span><p><span data-l="en">Which step does your dashboard count, and which step <b>does the work</b>?</span><span data-l="vi">Dashboard của bạn đếm bước nào, và bước nào <b>mới thật sự làm việc</b>?</span></p></div>
+<div class="src-link"><a href="https://stratechery.com/2026/agentic-commerce-and-cart-construction/" target="_blank" rel="noopener">Stratechery — Agentic Commerce and Cart Construction &rarr;</a></div></div>
+<div class="spark"><div class="snum"><span class="n">02</span><span class="t"><span data-l="en">THE QUEUE WROTE IT</span><span data-l="vi">HÀNG ĐỢI VIẾT SẴN</span></span></div>
+<div class="eq"><div class="term"><div class="who">Jason Lemkin</div><div class="what"><span data-l="en">Owner, at nine figures of revenue selling agent software to restaurants, built its agent out of its own support archive. Grouped, the tickets came down to about 2,000 distinct operations, ranked by total support time rather than ticket count. That list was the roadmap and the eval suite at once, because a resolved ticket already contains the right answer. 241 tools across 27 product areas, from 829 merged pull requests in 25 weeks, with quality dropping past 200 tools until they stopped loading all of them on every request.</span><span data-l="vi">Owner, chín số doanh thu, bán agent cho nhà hàng, dựng agent từ chính kho support của mình. Gom lại, hàng trăm nghìn ticket còn khoảng 2.000 thao tác riêng biệt, xếp theo tổng số giờ support tiêu tốn chứ không theo số lượng ticket. Danh sách đó vừa là roadmap vừa là bộ eval, vì ticket đã xử lý tức là đã có đáp án. 241 tool trên 27 nhóm sản phẩm, từ 829 pull request merge trong 25 tuần, và qua mốc 200 tool thì chất lượng tụt, cho tới khi họ thôi nạp hết tool vào mỗi request.</span></div></div>
+<div class="op">+</div><div class="term"><div class="who">Frederick Winslow Taylor</div><div class="what"><span data-l="en">Scientific management: stand over the work with a stopwatch, break it into elementary operations, time each one, and the ranked list that falls out is both the task to be done and the standard it will be measured against.</span><span data-l="vi">Scientific management của Taylor: đứng cạnh người làm với cái đồng hồ bấm giây, chẻ công việc thành những thao tác sơ cấp, bấm giờ từng cái, và cái danh sách xếp hạng rơi ra từ đó vừa là việc phải làm vừa là chuẩn để đo lại.</span></div></div>
+<div class="op">=</div><div class="result"><div class="r"><span data-l="en">Owner ran a time-and-motion study its customers had already filled in for free, and the answer key came with it. Taylor&#x27;s catch arrives free too: a list ranked by hours burned automates the operations that exist instead of <u>asking which ones should</u>.</span><span data-l="vi">Owner chạy một nghiên cứu thời gian và động tác mà khách hàng đã điền hộ, miễn phí, lại kèm luôn đáp án. Cái bẫy của Taylor cũng đi kèm miễn phí: danh sách xếp theo số giờ đã đốt sẽ tự động hoá đúng những thao tác đang tồn tại, thay vì <u>hỏi thao tác nào đáng tồn tại</u>.</span></div></div></div>
+<div class="tickline"><span class="label"><span data-l="en">The tick</span><span data-l="vi">Câu hỏi trong ngày</span></span><p><span data-l="en">Your support queue is a ranked list of what, exactly: demand, or your own <b>unfixed defects</b>?</span><span data-l="vi">Hàng đợi support của bạn là danh sách xếp hạng của cái gì: nhu cầu, hay <b>lỗi bạn chưa sửa</b>?</span></p></div>
+<div class="src-link"><a href="https://www.saastr.com/dont-brainstorm-what-your-ai-agent-should-do-your-support-queue-is-the-spec/" target="_blank" rel="noopener">SaaStr — Don&#x27;t Brainstorm What Your AI Agent Should Do. How Owner Had Its Support Queue Write the Spec &rarr;</a></div></div>
+<div class="spark"><div class="snum"><span class="n">03</span><span class="t"><span data-l="en">WHEEL, FOLDED</span><span data-l="vi">VÔ LĂNG GẬP LẠI</span></span></div>
+<div class="eq"><div class="term"><div class="who">Jennifer Hahn</div><div class="what"><span data-l="en">BYD&#x27;s Tai 9 looks to be the first production car whose steering wheel folds in half and retracts into the dashboard, about ten seconds, leaving only the airbag visible. It is possible because steer-by-wire removed the mechanical column, legal in China for under a year, and because the 180-degree mechanism uses the same kinds of motors BYD developed for its humanoid robots. The wheel only disappears when the car is parked.</span><span data-l="vi">Tai 9 của BYD có vẻ là xe thương mại đầu tiên có vô lăng gập đôi rồi thu vào táp-lô, mất khoảng mười giây, chỉ còn lại cái airbag ở giữa. Làm được vì steer-by-wire đã bỏ trục lái cơ khí, thứ mà Trung Quốc hợp pháp hoá chưa đầy một năm, và vì cơ cấu gập 180 độ dùng đúng loại motor BYD làm cho robot humanoid của hãng. Và vô lăng chỉ biến mất khi xe đang đậu.</span></div></div>
+<div class="op">+</div><div class="term"><div class="who">Nathan Rosenberg</div><div class="what"><span data-l="en">Technological convergence: the big productivity jumps came from a capability built for one industry travelling sideways into unrelated ones, carried by the machine-tool makers rather than invented by the end producers.</span><span data-l="vi">Rosenberg gọi đó là technological convergence: những cú nhảy năng suất lớn đến từ một năng lực sinh ra cho ngành này rồi đi ngang sang ngành khác, do mấy ông làm máy công cụ mang đi chứ không phải do nhà sản xuất cuối nghĩ ra.</span></div></div>
+<div class="op">=</div><div class="result"><div class="r"><span data-l="en">Nobody studied drivers to get here. A motor built for a robot&#x27;s joint and a rule change got here, and the interaction followed along behind. The parts bin writes design briefs now, and <u>it only lets you have the feature while parked</u>.</span><span data-l="vi">Không ai nghiên cứu người lái để ra được thứ này. Một cái motor làm cho khớp robot và một lần đổi luật mới ra, rồi phần interaction lẽo đẽo chạy theo sau. Giờ cái kệ linh kiện viết design brief, và nó <u>chỉ cho bạn dùng tính năng đó khi xe đã đậu</u>.</span></div></div></div>
+<div class="tickline"><span class="label"><span data-l="en">The tick</span><span data-l="vi">Câu hỏi trong ngày</span></span><p><span data-l="en">How many of your product&#x27;s best ideas are really just <b>inventory you happened to have</b>?</span><span data-l="vi">Những ý tưởng hay nhất của sản phẩm bạn, bao nhiêu phần thật ra chỉ là <b>đồ sẵn có trong kho</b>?</span></p></div>
+<div class="src-link"><a href="https://www.dezeen.com/2026/11/30/byd-tai-9-fangchengbao/" target="_blank" rel="noopener">Dezeen — BYD debuts fold-away steering wheel in production car &rarr;</a></div></div>
+<nav class="ednav"><a class="pn prev" href="2026-11-30.html"><span class="ar">&larr;</span><span class="dt"><span data-l="en">Previous</span><span data-l="vi">Hôm trước</span><br>2026-11-30</span></a><a class="all" href="../../index.html"><span data-l="en">All threads</span><span data-l="vi">Tất cả</span></a><span class="pn off">&rarr;</span></nav>
+<footer><div class="label"><span data-l="en">Today: Ben Thompson / Simon Kuznets / Jason Lemkin / Frederick Winslow Taylor / Jennifer Hahn / Nathan Rosenberg<br>Morning Spark — curated from twelve minds worth listening to.</span><span data-l="vi">Hôm nay: Ben Thompson / Simon Kuznets / Jason Lemkin / Frederick Winslow Taylor / Jennifer Hahn / Nathan Rosenberg<br>Morning Spark — chắt lọc từ mười hai cái đầu đáng nghe.</span></div></footer>
+</div>
+<script>
+(function(){
+  var root=document.documentElement,btns=document.querySelectorAll(".langs button"),KEY="ms-lang";
+  function apply(l){
+    root.setAttribute("data-lang",l);root.setAttribute("lang",l);
+    for(var i=0;i<btns.length;i++){btns[i].setAttribute("aria-pressed",btns[i].getAttribute("data-set")===l?"true":"false")}
+    try{localStorage.setItem(KEY,l)}catch(e){}
+  }
+  for(var i=0;i<btns.length;i++){
+    btns[i].addEventListener("click",function(){apply(this.getAttribute("data-set"))})
+  }
+  var saved=null;try{saved=localStorage.getItem(KEY)}catch(e){}
+  var guess=(navigator.language||"").toLowerCase().indexOf("vi")===0?"vi":"en";
+  apply(saved==="vi"||saved==="en"?saved:guess);
+})();
+</script>
+</body></html>

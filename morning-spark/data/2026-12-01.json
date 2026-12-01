@@ -1,0 +1,117 @@
+{
+  "date": "2026-12-01",
+  "edition": 103,
+  "framing": "Three cards where the deciding input was already lying around.",
+  "framing_vi": "Ba tấm: cái quyết định vốn đã nằm sẵn ở đó.",
+  "note": "Themes: Ben Thompson's 30 Nov Stratechery piece on agentic commerce (Stripe's Ernie Tedeschi calling Black Friday the busiest agentic day so far, spend +95 per cent and 71 per cent more purchases versus 20 Nov, shoppers +49 per cent, a third first-ever agentic buyers, retail share double its October average, purchases from under a dollar to over ten thousand; Shopify at 2.3 million dollars and 27,000 orders a minute with Shop app agent sales 3.3x year on year; Eric Seufert's three-way split into hard agentic, soft agentic and agentic discovery; Thompson's counter that all of it over-indexes on the transaction and the real unit is cart construction; his producer Jim as the original human agent filling a B&H cart; the camera-mounted monitor project iterated with Claude from USB displays to HDMI to PoE Raspberry Pi panels in a 3D-printed housing, two carts, 96.93 at Amazon and 336.80 at PiShop, 433.73 total, 'both ordered'; seven large projects with up to eight suppliers and hundreds of items, every one ending in a human click so none of it counts; requirements and preferences as outputs of the agentic process rather than inputs) read against Simon Kuznets to land on the meter being bolted to the one step a human still performs. Jason Lemkin's 28 Nov SaaStr write-up of Owner Agent (nine figures of revenue, triple-digit growth, agentic software for restaurant SMBs; hundreds of thousands of historical support cases explored in an internal Eval Dash and ranked by support time, grouping down to about 2,000 distinct operations that became the roadmap in priority order and the eval suite at once; a support ticket as the strongest demand signal there is, beating a survey or a feature vote; ranking by time to resolve rather than ticket count so the agent pays for itself early; evals almost free because a person already produced the right answer; 241 tools across 27 product areas from 829 merged PRs in 25 weeks, each product team shipping into the agent rather than waiting on a central AI team; quality dropping past about 200 tools because loading every tool filled the context, now 3 menu tools instead of 241; agent permissions equal to the acting user's; every tool labelled by cost of a mistake, with extra confirmation on the expensive ones; line-by-line before-and-after approval; Owner Agent Insights scoring production conversations and writing up unmet requests as recommended tools in Slack; Forge turning failures into offline eval cases that must pass and stay in the suite; the export-group-rank-build-top-20 recipe for anyone smaller) read against Frederick Winslow Taylor's stopwatch to land on a time-and-motion study the customers filled in for free, with Taylor's blind spot attached. Jennifer Hahn's 30 Nov Dezeen report on BYD's Tai 9 (Fangchengbao sub-brand, on sale in China this month; steering wheel rim folds in half and back on itself then retracts into a hidden compartment in about ten seconds leaving only the central airbag; possible because steer-by-wire removed the mechanical column, which China legalised less than a year ago; the 180-degree mechanism using the same types of motors BYD developed for its humanoid robots, per general manager Xiong Tianbo; the wheel only folding when parked since the six-seater is not designed to be fully autonomous, making room for an aeroplane-style table; near-flat reclining seats for charging and camping; 2,865 kg, 5.3 m, 248-mile electric range, 0 to 62 in 4.8 s; Hyundai, Tensor and Ford's folding-table wheel as prior concepts) read against Nathan Rosenberg's technological convergence to land on the parts bin writing the design brief. Through-line: in all three the deciding input was already lying around and uncounted -- a cart, a ticket archive, a motor on a shelf. Steered off Ed 102's avoid list: no card argues that a price reveals the real product (card one is about what the ledger omits, not about what a price confesses, and no card has a tier or an add-on in it), none has a punchline about a skill existing only in the doing, and none proposes publishing or exposing by default instead of gating -- card three in fact ends on a capability deliberately fenced to one state. Card one was kept off Goodhart (Ed 95, measure as target) and off Labov (Ed 100, the register you can collect cleanly): Kuznets is used for the narrower claim that the account's recordable form decides what exists at all, and Griliches (Ed 83) was rejected to avoid two productivity-measurement B-sides. Card two was deliberately not framed as discovery or continuous interviewing, which would have collided with Teresa Torres (Ed 99), and not as evals-are-the-moat. Card three was kept off Baldwin's modularity (Ed 95) and off Bainbridge's ironies of automation (Ed 70) by making it a supply-of-components card rather than a handover card. Verification: all three pieces fetched in full over curl with a browser user agent and read end to end; all three URLs re-checked for 200 immediately before building. stratechery.com served the complete article body to curl including the Stripe sponsor block, so no paywall this run, though its RSS feed returned 429. saastr.com and dezeen.com both serve full bodies. thenewstack.io 403s to curl on every article and could not be read, which cost three strong candidates (the Karpathy 7-hour 45,000-line run, 'Why giving AI agents more data can actually make them less reliable', and the Cloudflare agent-search toggle); retry only if its block lifts. Unused from Thompson: the V1-sucks argument about transposing old business models onto new media, the Facebook feed history, Alexa for Shopping and Amazon's ads-in-agent move, Muse and the no-ad-data promise nobody believed, the Instagram lean-back versus AI lean-forward contrast, the transistor-mainframe analogy and the enterprise-versus-consumer split, and the long-tail retailers who block agents. Unused from Lemkin: the Daniel Ternyak source write-up at building.owner.com, the 30 per cent week-over-week usage growth, the human handoff with full conversation, and the SaaStr Fund disclosure. Unused from Hahn: Polestar's missing rear window, the camping and charging framing, and the full spec sheet. B-sides grounded: Kuznets on the 1934 national income report and his later warnings that welfare cannot be inferred from income, kept to the recordable-form claim; Taylor on the stopwatch, elementary operations and the one best method, with the critique that the observed record encodes the current workaround; Rosenberg on Technological Change in the Machine Tool Industry and convergence, kept apart from Brian Arthur's increasing returns (Ed 76). All three B-sides new to the 102-edition ledger, as are A-sides Jennifer Hahn and Grace Huckins (unused). Roster: Ben Thompson A-side n=14, last Ed 98; Jason Lemkin n=2, last Ed 70; Jennifer Hahn n=0. Hosts: stratechery.com last Ed 98, saastr.com n=0, dezeen.com last Ed 99. Deliberately rested: arstechnica.com, huggingface.co and technologyreview.com (all Ed 102), cutlefish.substack.com, simonwillison.net and martinfowler.com (Ed 101). Best unused on the shelf, in order: MIT Technology Review 'AI learns from us. How can we learn from AI?' by Grace Huckins (30 Nov, a Prediction Revolution book excerpt, read in full this run and held only because technologyreview.com ran yesterday -- Been Kim's wordless AlphaZero chess-puzzle teaching and the zone of proximal development, strongest candidates Thomas Kuhn on incommensurability or Ludwik Fleck, both n=0; take it within a few editions before it ages); Will Larson 'Shaping the industry through independent reproduction of results within our companies' (27 Nov, lethain.com, read in full this run, dropped only because it doubled the epistemic axis with card one -- pair with Robert K. Merton on organized skepticism and the Matthew effect, n=0); Lenny's Newsletter 'Coding is solved -- now what do we do?' with Simon Willison (29 Nov, now two editions clear of Willison's Ed 101 A-side slot); Brian Potter 'The Invention Algorithm' (27 Nov, construction-physics.com n=0, carried for a third edition now -- take it or retire it); IEEE Spectrum 'Poetry for Engineers: Prompt Engineering for Odysseus' (28 Nov) and 'This ER Doctor Became a Hospital's First Clinical AI Engineer' (27 Nov); O'Reilly Radar 'Assessing AI Impact: Notes for Your CFO' (25 Nov, still pairs well with Solow, n=0) and 'The Invariants of Physics Research' (30 Nov); Teresa Torres 'Chs. 12 & 13: Managing Discovery Cycles & Showing Your Work' (30 Nov, producttalk.org, a core roster source gone quiet); Quanta 'Does Behavior Emerge From Beyond the Physical World?' (30 Nov); Rest of World 'As U.S.-China tensions rise, Silicon Valley gathers around the mahjong table' (30 Nov); Hugging Face 'How to build and maintain an agentic evaluation' (23 Nov). Sean Goedecke 'Just pick the smarter model' (29 Nov) was read in full and rejected: cost per token versus cost per solution is too close to Ed 100's Eugene Yan and Taguchi card. Still owed from Ed 63: Cagan x Webb on rehearsing a decision while the stakes are trivial, now thirty-nine editions old -- the Commoncog tactical-decision-games piece is still the natural carrier, or retire it. The unspent Goffman front-stage pairing from Ed 83 is still waiting. Feed notes: 48 of 50 roster feeds returned 200 over curl; stratechery.com/feed 429s under load (the article itself is fine), gibsonbiddle.com/blog?format=rss and anthropic.com/rss.xml 404. Stale: andrewchen.com, longform.asmartbear.com, aprildunford.com, melissaperri.com, svpg.com, martinfowler.com, eugeneyan.com, commoncog.com, strangeloopcanon.com, surfingcomplexity.blog, danluu.com, elenaverna.com and joereis.substack.com all had nothing newer than 24 Nov. WebSearch was not needed; the curl feed sweep did all the work. Avoid tomorrow: anything whose punchline is that the metric omits the real work; the spec or the answer key already existing in records you hold; and capability arriving as a by-product of something built for another purpose.",
+  "sparks": [
+    {
+      "title": "THE MISSING CART",
+      "title_vi": "GIỎ HÀNG BỊ BỎ SÓT",
+      "headline": "The busiest agentic day on record counted none of his agentic buying",
+      "headline_vi": "Ngày agentic đông nhất từng ghi nhận, không đếm đồng nào anh mua bằng agent",
+      "a": {
+        "who": "Ben Thompson",
+        "what": "Stripe called Black Friday the busiest agentic day yet: spend up 95 per cent on the previous Friday, 49 per cent more shoppers, a third of them buying through an agent for the first time. None of Thompson's own agent-driven purchases are in that number, because he clicked Buy himself. Every definition on offer indexes on the transaction; the part that matters is cart construction, and the agent he wants filling the cart is the one that helped him define the problem. Requirements are not inputs to the purchase, they are outputs of the work.",
+        "what_vi": "Stripe gọi Black Friday là ngày agentic đông nhất từ trước tới giờ: chi tiêu tăng 95 phần trăm so với thứ Sáu tuần trước, số người mua qua agent tăng 49 phần trăm, một phần ba là lần đầu. Nhưng không đồng nào Thompson mua qua agent nằm trong con số đó, vì anh tự bấm Buy. Mọi định nghĩa đang đặt hết vào transaction, còn phần đáng giá là cart construction: agent anh muốn xếp giỏ hàng chính là agent đã giúp anh hiểu bài toán. Requirement không phải input của cú mua, nó là output của cả quá trình làm."
+      },
+      "b": {
+        "who": "Simon Kuznets",
+        "what": "Kuznets built the US national accounts and then spent decades warning that the account is not the thing. National income measures what passes through the market in a form the ledger can record, and whatever sits outside that form is handled as if it never happened.",
+        "what_vi": "Kuznets dựng ra hệ thống national accounts của Mỹ, rồi dành mấy chục năm cảnh báo rằng sổ sách không phải hiện thực. Thu nhập quốc dân chỉ đếm những gì đi qua thị trường ở dạng mà sổ ghi được, phần nằm ngoài dạng đó bị xử lý như thể chưa từng xảy ra."
+      },
+      "result": "The agentic-commerce meter is bolted to the one step a human still performs. The weeks of specifying, the cart assembled across eight suppliers, all of it is off-ledger, so the category will read as stalled right up to the moment the click goes away.",
+      "result_vi": "Cái đồng hồ đo agentic commerce đang bắt vít vào đúng bước duy nhất còn lại cho con người. Mấy tuần đặc tả, cái giỏ ghép từ tám nhà cung cấp, tất cả nằm ngoài sổ, nên ngành này sẽ trông như giậm chân tại chỗ cho tới đúng lúc cú click biến mất.",
+      "result_underline": "right up to the moment the click goes away",
+      "result_underline_vi": "cho tới đúng lúc cú click biến mất",
+      "tick": "Which step does your dashboard count, and which step does the work?",
+      "tick_vi": "Dashboard của bạn đếm bước nào, và bước nào mới thật sự làm việc?",
+      "tick_bold": [
+        "does the work"
+      ],
+      "tick_bold_vi": [
+        "mới thật sự làm việc"
+      ],
+      "provocation": "Stripe's record agentic Black Friday counted transactions. Thompson's agent spent weeks constructing carts across eight suppliers, he clicked Buy, and none of it registered. Kuznets built the national accounts and then warned about them: the ledger decides what exists.",
+      "provocation_vi": "Black Friday agentic kỷ lục của Stripe đếm transaction. Agent của Thompson mất mấy tuần ghép giỏ hàng qua tám nhà cung cấp, anh tự bấm Buy, và không có gì được ghi nhận. Kuznets dựng ra national accounts rồi cảnh báo về chính nó: sổ sách quyết định cái gì tồn tại.",
+      "source": {
+        "site": "Stratechery",
+        "title": "Agentic Commerce and Cart Construction",
+        "url": "https://stratechery.com/2026/agentic-commerce-and-cart-construction/",
+        "published": "2026-11-30"
+      }
+    },
+    {
+      "title": "THE QUEUE WROTE IT",
+      "title_vi": "HÀNG ĐỢI VIẾT SẴN",
+      "headline": "Hundreds of thousands of tickets collapsed into 2,000 operations, pre-ranked",
+      "headline_vi": "Hàng trăm nghìn ticket gom lại thành 2.000 thao tác, xếp hạng sẵn",
+      "a": {
+        "who": "Jason Lemkin",
+        "what": "Owner, at nine figures of revenue selling agent software to restaurants, built its agent out of its own support archive. Grouped, the tickets came down to about 2,000 distinct operations, ranked by total support time rather than ticket count. That list was the roadmap and the eval suite at once, because a resolved ticket already contains the right answer. 241 tools across 27 product areas, from 829 merged pull requests in 25 weeks, with quality dropping past 200 tools until they stopped loading all of them on every request.",
+        "what_vi": "Owner, chín số doanh thu, bán agent cho nhà hàng, dựng agent từ chính kho support của mình. Gom lại, hàng trăm nghìn ticket còn khoảng 2.000 thao tác riêng biệt, xếp theo tổng số giờ support tiêu tốn chứ không theo số lượng ticket. Danh sách đó vừa là roadmap vừa là bộ eval, vì ticket đã xử lý tức là đã có đáp án. 241 tool trên 27 nhóm sản phẩm, từ 829 pull request merge trong 25 tuần, và qua mốc 200 tool thì chất lượng tụt, cho tới khi họ thôi nạp hết tool vào mỗi request."
+      },
+      "b": {
+        "who": "Frederick Winslow Taylor",
+        "what": "Scientific management: stand over the work with a stopwatch, break it into elementary operations, time each one, and the ranked list that falls out is both the task to be done and the standard it will be measured against.",
+        "what_vi": "Scientific management của Taylor: đứng cạnh người làm với cái đồng hồ bấm giây, chẻ công việc thành những thao tác sơ cấp, bấm giờ từng cái, và cái danh sách xếp hạng rơi ra từ đó vừa là việc phải làm vừa là chuẩn để đo lại."
+      },
+      "result": "Owner ran a time-and-motion study its customers had already filled in for free, and the answer key came with it. Taylor's catch arrives free too: a list ranked by hours burned automates the operations that exist instead of asking which ones should.",
+      "result_vi": "Owner chạy một nghiên cứu thời gian và động tác mà khách hàng đã điền hộ, miễn phí, lại kèm luôn đáp án. Cái bẫy của Taylor cũng đi kèm miễn phí: danh sách xếp theo số giờ đã đốt sẽ tự động hoá đúng những thao tác đang tồn tại, thay vì hỏi thao tác nào đáng tồn tại.",
+      "result_underline": "asking which ones should",
+      "result_underline_vi": "hỏi thao tác nào đáng tồn tại",
+      "tick": "Your support queue is a ranked list of what, exactly: demand, or your own unfixed defects?",
+      "tick_vi": "Hàng đợi support của bạn là danh sách xếp hạng của cái gì: nhu cầu, hay lỗi bạn chưa sửa?",
+      "tick_bold": [
+        "unfixed defects"
+      ],
+      "tick_bold_vi": [
+        "lỗi bạn chưa sửa"
+      ],
+      "provocation": "Owner turned hundreds of thousands of support tickets into about 2,000 operations, ranked by the hours each cost to resolve, and shipped 241 agent tools in 25 weeks. The resolved tickets became the evals. Taylor's stopwatch did the same thing, and had one blind spot.",
+      "provocation_vi": "Owner biến hàng trăm nghìn ticket support thành khoảng 2.000 thao tác, xếp theo số giờ phải bỏ ra để xử lý, rồi ship 241 tool cho agent trong 25 tuần. Ticket đã xử lý trở thành eval. Đồng hồ bấm giây của Taylor làm y hệt, và có đúng một điểm mù.",
+      "source": {
+        "site": "SaaStr",
+        "title": "Don't Brainstorm What Your AI Agent Should Do. How Owner Had Its Support Queue Write the Spec",
+        "url": "https://www.saastr.com/dont-brainstorm-what-your-ai-agent-should-do-your-support-queue-is-the-spec/",
+        "published": "2026-11-28"
+      }
+    },
+    {
+      "title": "WHEEL, FOLDED",
+      "title_vi": "VÔ LĂNG GẬP LẠI",
+      "headline": "The steering wheel folds away because a robot's motor was already on the shelf",
+      "headline_vi": "Vô lăng gập được vì cái motor của con robot đã nằm sẵn trên kệ",
+      "a": {
+        "who": "Jennifer Hahn",
+        "what": "BYD's Tai 9 looks to be the first production car whose steering wheel folds in half and retracts into the dashboard, about ten seconds, leaving only the airbag visible. It is possible because steer-by-wire removed the mechanical column, legal in China for under a year, and because the 180-degree mechanism uses the same kinds of motors BYD developed for its humanoid robots. The wheel only disappears when the car is parked.",
+        "what_vi": "Tai 9 của BYD có vẻ là xe thương mại đầu tiên có vô lăng gập đôi rồi thu vào táp-lô, mất khoảng mười giây, chỉ còn lại cái airbag ở giữa. Làm được vì steer-by-wire đã bỏ trục lái cơ khí, thứ mà Trung Quốc hợp pháp hoá chưa đầy một năm, và vì cơ cấu gập 180 độ dùng đúng loại motor BYD làm cho robot humanoid của hãng. Và vô lăng chỉ biến mất khi xe đang đậu."
+      },
+      "b": {
+        "who": "Nathan Rosenberg",
+        "what": "Technological convergence: the big productivity jumps came from a capability built for one industry travelling sideways into unrelated ones, carried by the machine-tool makers rather than invented by the end producers.",
+        "what_vi": "Rosenberg gọi đó là technological convergence: những cú nhảy năng suất lớn đến từ một năng lực sinh ra cho ngành này rồi đi ngang sang ngành khác, do mấy ông làm máy công cụ mang đi chứ không phải do nhà sản xuất cuối nghĩ ra."
+      },
+      "result": "Nobody studied drivers to get here. A motor built for a robot's joint and a rule change got here, and the interaction followed along behind. The parts bin writes design briefs now, and it only lets you have the feature while parked.",
+      "result_vi": "Không ai nghiên cứu người lái để ra được thứ này. Một cái motor làm cho khớp robot và một lần đổi luật mới ra, rồi phần interaction lẽo đẽo chạy theo sau. Giờ cái kệ linh kiện viết design brief, và nó chỉ cho bạn dùng tính năng đó khi xe đã đậu.",
+      "result_underline": "it only lets you have the feature while parked",
+      "result_underline_vi": "chỉ cho bạn dùng tính năng đó khi xe đã đậu",
+      "tick": "How many of your product's best ideas are really just inventory you happened to have?",
+      "tick_vi": "Những ý tưởng hay nhất của sản phẩm bạn, bao nhiêu phần thật ra chỉ là đồ sẵn có trong kho?",
+      "tick_bold": [
+        "inventory you happened to have"
+      ],
+      "tick_bold_vi": [
+        "đồ sẵn có trong kho"
+      ],
+      "provocation": "BYD's Tai 9 is the first production car with a steering wheel that retracts into the dashboard, made possible by steer-by-wire legalised in China this year and by motors built for BYD's humanoid robots. It folds only when parked. Rosenberg's point was that capability travels sideways between industries long before anyone asks for it.",
+      "provocation_vi": "Tai 9 của BYD là xe sản xuất đầu tiên có vô lăng thu vào táp-lô, nhờ steer-by-wire vừa được hợp pháp hoá ở Trung Quốc năm nay và nhờ motor làm cho robot humanoid của hãng. Nó chỉ gập khi xe đậu. Ý của Rosenberg: năng lực đi ngang giữa các ngành từ lâu trước khi có ai đặt hàng nó.",
+      "source": {
+        "site": "Dezeen",
+        "title": "BYD debuts fold-away steering wheel in production car",
+        "url": "https://www.dezeen.com/2026/11/30/byd-tai-9-fangchengbao/",
+        "published": "2026-11-30"
+      }
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+Morning Spark · Tuesday, December 1 · Ed. 103
+Three cards where the deciding input was already lying around.
+
+─────────────────
+01 · The busiest agentic day on record counted none of his agentic buying
+Ben Thompson × Simon Kuznets
+Stripe's record agentic Black Friday counted transactions. Thompson's agent spent weeks constructing carts across eight suppliers, he clicked Buy, and none of it registered. Kuznets built the national accounts and then warned about them: the ledger decides what exists.
+→ https://stratechery.com/2026/agentic-commerce-and-cart-construction/
+
+─────────────────
+02 · Hundreds of thousands of tickets collapsed into 2,000 operations, pre-ranked
+Jason Lemkin × Frederick Winslow Taylor
+Owner turned hundreds of thousands of support tickets into about 2,000 operations, ranked by the hours each cost to resolve, and shipped 241 agent tools in 25 weeks. The resolved tickets became the evals. Taylor's stopwatch did the same thing, and had one blind spot.
+→ https://www.saastr.com/dont-brainstorm-what-your-ai-agent-should-do-your-support-queue-is-the-spec/
+
+─────────────────
+03 · The steering wheel folds away because a robot's motor was already on the shelf
+Jennifer Hahn × Nathan Rosenberg
+BYD's Tai 9 is the first production car with a steering wheel that retracts into the dashboard, made possible by steer-by-wire legalised in China this year and by motors built for BYD's humanoid robots. It folds only when parked. Rosenberg's point was that capability travels sideways between industries long before anyone asks for it.
+→ https://www.dezeen.com/2026/11/30/byd-tai-9-fangchengbao/
+
+Full styled card → open the session.
