@@ -1,0 +1,117 @@
+{
+  "date": "2026-12-02",
+  "edition": 104,
+  "framing": "Three cards where the gap was the design, not the shortfall.",
+  "framing_vi": "Ba tấm: khoảng trống là chủ ý thiết kế, không phải thiếu sót.",
+  "note": "Themes: Sean Goedecke's 1 Dec post on being disagreeable to use AI well (the palantir as the model for an LLM -- always accurate, broke Saruman and Denethor, held by Aragorn through will not intelligence; models knowing more than you and adopting an authoritative air on any topic; the Graham Priest seminar anecdote, interrupting to ask basic questions because either the speaker expressed it badly or everyone else is lost too; the thousand-line diff you must refuse without understanding it; 'ten suggestions' answered with 1-6 are bad vibes, 8 and 10 only; the loop of 'how could you improve this diff, okay go do that' ending in an unmergeable mess of fallbacks and mutexes; his earlier line that human-AI partnerships are for alignment not capability and that models hold technical values you do not share; feeding every blog post through several models, about 80 per cent going out with at least one point the models begged him to change, models picking up a footnote and insisting it is the real idea; the prediction-markets-and-insider-trading draft he scrapped because the models convinced him; the rule never to accept more than half an agent's suggestions, with a higher share read as the will slipping; rejecting closer to 50 per cent on code and over 90 per cent on writing review; skin in the game as the asymmetry) read against Solomon Asch's conformity experiments to land on the fifty per cent quota as a prosthetic ally. Cloudflare Research's 1 Dec response to Anthropic's 30 Nov lattice papers (JP Aumasson, Mari Galicer, Christopher Patton, Bas Westerbaan; four math papers plus Lean formalization; new quantum algorithms against Module-LWE and Module-SIS, the problems under ML-KEM and ML-DSA; purely theoretical, no impact on deployed cryptosystems; the hardware does not exist, needing billions of logical qubits against thousands today, and 10x to 100x scaling would break elliptic curves and RSA first; a galactic algorithm whose runtime on deployed parameters exceeds the resources in the galaxy, complexity around 2^x for x above a thousand against a 2^128 target, orders of magnitude slower than the best classical attacks; exponential rather than quasi-polynomial as the security level scales; AI as an aggregator of human knowledge connecting dots across research communities, Navier-Stokes and Riemann cited; migration begun 2019, post-quantum enabled for all websites in 2022, 73 per cent of human traffic now post-quantum encrypted; the closing claim that AI does not change whether a system is secure, only how fast we learn its exact security level) read against Henry Petroski's factor of safety as a factor of ignorance to land on cryptanalysis spending a margin rather than breaking a system. Allison Marsh's 1 Dec IEEE Spectrum Past Forward piece on A.C. Gilbert (Mysto Manufacturing 1909 selling magic sets, renamed A.C. Gilbert 1916; Erector Set 1913, chemistry sets 1922, American Flyer trains 1938, largest toy manufacturer in the world by 1941; the 1950 U-238 Atomic Energy Lab with four jars of uranium ore; the Gilbert Electric Eye, a selenium photodetector plus relays marketed as the scientific sensation that mystifies everyone, and GE's Magic Eye line that probably blocked the name; the 1926 AIEE cigar-sorting machine at 60 cigars a minute and Popular Mechanics' 1931 magic eye of science; the 1932 film Jewel Robbery; revenue under 10,000 dollars in year one to 20 million by 1953; the Gilbert Hall of Science opened 17 Sept 1941 at Fifth Avenue and 25th Street, 1,500 children on opening day, explicitly not a museum but an Art Deco emporium with small appliances on the fourth floor so parents were dragged past the Ferris wheels and dioramas; satellite halls in Chicago, Miami, DC and New Haven, and mini halls inside department stores; 150 patents; Yale medicine abandoned for toys; 1908 Olympic pole vault gold, the banned flexible bamboo pole, the hole he dug that became the pole vault box, 3.7 m in the final) read against Friedrich Froebel's kindergarten gifts to land on the curriculum and the SKU ladder being one list. Through-line: in all three the gap is the design -- the half you refuse, the security margin, the limit the kit lets you reach. Steered off Ed 103's avoid list: no card argues that a metric omits the real work (card two is about a margin being consumed, not about an uncounted activity), none has a spec or answer key already sitting in records you hold, and none has capability arriving as a by-product of something built for another purpose -- card three is the opposite, a sequence designed on purpose and then priced. B-sides: Asch kept to the conformity line experiments and the one-ally result, deliberately not Janis (Ed 78 groupthink) and not Milgram, who is still unused; Petroski on the factor of safety as a factor of ignorance, chosen over Shannon's work factor because Shannon was the Ed 77 B-side; Froebel on the gifts, chosen over Papert (Ed 85) and Montessori. Asch, Petroski and Froebel are all new to the 103-edition ledger. A-sides Sean Goedecke n=4 but last at Ed 94, JP Aumasson n=0, Allison Marsh n=0. Hosts: seangoedecke.com last Ed 94, blog.cloudflare.com n=0, spectrum.ieee.org last around Ed 90. Deliberately rested: stratechery.com, saastr.com and dezeen.com (all Ed 103), arstechnica.com and technologyreview.com (Ed 102). Verification: all three pieces fetched in full over curl with a browser user agent and read end to end; all three URLs rechecked immediately before building. The Goedecke feed URL 301s -- the canonical form is www.seangoedecke.com with a lowercase -ai- slug, which is what is in the JSON. WebSearch was not needed; a 69-feed curl sweep did the work. Blocked this run: netflixtechblog.com (Medium) 403s to curl and its www host fails TLS handshake, which cost the GlowNet HDR piece of 30 Nov -- a strong builder card paired with Nelson Goodman on autographic versus allographic art, worth retrying from another mirror. thenewstack.io still 403s on every article, second run in a row, costing 'GitHub now has 1.4 million AGENTS.md files' and the AWS Continuum agent-security piece. brianbalfour.com/feed, feedburner's O'Reilly Radar and anthropic.com/news/rss.xml all 404; knowingless.com 429. Best unused on the shelf, in order: MIT Technology Review 'AI learns from us. How can we learn from AI?' by Grace Huckins (30 Nov, read in full on the Ed 103 run, now two editions of host rest -- Thomas Kuhn on incommensurability or Ludwik Fleck, both n=0; take it now or retire it); Will Larson 'Shaping the industry through independent reproduction of results within our companies' (27 Nov, lethain.com, read in full previously, pair with Robert K. Merton on organized skepticism, n=0); Lenny's Newsletter 'Coding is solved -- now what do we do?' with Simon Willison (29 Nov, Willison last A-side Ed 101, so clear from Ed 105); Ethan Mollick 'The Organizational AI Gap' (30 Nov, oneusefulthing.org, Mollick last Ed 85); Marc Brooker 'A Correctness Approach for Modern Systems Software' (30 Nov, but Brooker was an A-side recently, so lead with the piece not the person); Teresa Torres 'Chs. 12 & 13: Managing Discovery Cycles & Showing Your Work' (30 Nov) and the new 'Clarity' podcast with Petra Wille (1 Dec) -- producttalk.org is a core roster source last used Ed 99; Microsoft Research 'Forgotten, or just hidden? Stress testing how AI models unlearn' (30 Nov, n=0 host, pairs with Viktor Mayer-Schoenberger on forgetting as a default, n=0); Pragmatic Engineer 'Inside Ramp's AI Transformation' (1 Dec); LeadDev 'AI agents have production access but no manager' (30 Nov) and 'No one cares about DevEx anymore' (30 Nov); Stack Overflow 'How can you trust your code when you didn't write it?' (1 Dec); Quanta 'Does Behavior Emerge From Beyond the Physical World?' (30 Nov); Rest of World 'As U.S.-China tensions rise, Silicon Valley gathers around the mahjong table' (30 Nov); Vitalik Buterin 'A shallow dive into open-source chip design' (26 Nov, good for the hardware eye); Dezeen's Pantone Aqua Splash colour of the year (1 Dec, host needs a rest first); Platformer 'Was 2026 peak newsletter?' (1 Dec). Brian Potter 'The Invention Algorithm' (27 Nov, construction-physics.com) has now been carried four editions -- take it or drop it. Still owed from Ed 63: Cagan x Webb on rehearsing a decision while the stakes are trivial, now forty editions old; the Commoncog tactical-decision-games piece remains the natural carrier. The unspent Goffman front-stage pairing from Ed 83 is still waiting. Stale this sweep, nothing newer than 26 Nov: cutlefish.substack.com, andrewchen.substack.com, longform.asmartbear.com, aprildunford.com, melissaperri.com, svpg.com, martinfowler.com, commoncog.com, elenaverna.com, joereis.substack.com, eugeneyan.com, danluu.com, hamel.dev, benn.substack.com, nngroup.com, matduggan.com, interconnected.org. Avoid tomorrow: anything whose punchline is that you must distrust a confident machine; anything resting on a safety margin or a buffer being quietly consumed; and anything where the teaching artifact turns out to be the sales artifact.",
+  "sparks": [
+    {
+      "title": "THE HALF YOU REJECT",
+      "title_vi": "NỬA PHẢI GẠT ĐI",
+      "headline": "Never accept more than half of what the model hands you",
+      "headline_vi": "Đừng nhận quá một nửa những gì model đưa cho bạn",
+      "a": {
+        "who": "Sean Goedecke",
+        "what": "Goedecke's model for an LLM is the palantir: always accurate, and it still broke Saruman and Denethor, while Aragorn held it through will rather than intelligence. Models know more than you and take an authoritative air on everything, so using one well is a sustained act of disagreement, and that takes ego. His rule is a ratio. Never accept more than half an agent's suggestions, and read a higher number as your will slipping. He runs every post through several models, and about eight in ten go out still carrying a point the models were begging him to change. You are the one with skin in the game, so whether the model is happy with the answer is not the question.",
+        "what_vi": "Với Goedecke, LLM giống cái palantir: luôn chính xác, mà vẫn bẻ gãy Saruman và Denethor, còn Aragorn giữ được nó nhờ ý chí chứ không nhờ thông minh hơn. Model biết nhiều hơn bạn và lên giọng chuyên gia về mọi thứ, nên dùng nó tốt là liên tục phản biện, và việc đó cần cái ego. Quy tắc của anh là một tỷ lệ: đừng nhận quá một nửa số suggestion của agent, nhận nhiều hơn thì hiểu là ý chí đang tuột. Anh đẩy mọi bài qua vài model, và khoảng tám trên mười bài đăng lên vẫn giữ nguyên cái điểm mà model năn nỉ anh sửa. Bạn là người chịu trách nhiệm cuối, nên model có hài lòng với đáp án hay không thì không phải chuyện đáng hỏi."
+      },
+      "b": {
+        "who": "Solomon Asch",
+        "what": "Asch put one real subject in a room of confederates and asked which line was longer. The answer was obvious, the group was unanimous and wrong, and most subjects went along with it at least once. What brought independent judgement back was not more evidence. It was one other person in the room saying the true thing out loud.",
+        "what_vi": "Asch đặt một người thật vào phòng toàn người đóng vai, rồi hỏi đoạn thẳng nào dài hơn. Câu trả lời hiển nhiên, cả nhóm đồng thanh và sai, và phần lớn người thật ít nhất một lần cũng theo nhóm. Thứ kéo họ về lại phán đoán độc lập không phải thêm bằng chứng. Chỉ cần một người khác trong phòng nói thẳng ra điều đúng."
+      },
+      "result": "Asch's rescue was an ally, and an agent is a room arranged so there is none: one voice, unanimous by construction, fluent at every turn and never tired. The fifty per cent is not modesty. It is the ally you have to install yourself, a quota holding the line your judgement cannot hold alone.",
+      "result_vi": "Cứu cánh trong thí nghiệm Asch là một người đồng minh, còn agent là cái phòng được dựng sao cho không có ai: một giọng duy nhất, đồng thuận ngay từ cấu tạo, lúc nào cũng trôi chảy và không bao giờ mỏi. Con số năm mươi phần trăm không phải sự khiêm tốn. Đó là người đồng minh bạn phải tự dựng lên, một cái quota giữ phòng tuyến mà phán đoán của bạn tự giữ không nổi.",
+      "result_underline": "a quota holding the line your judgement cannot hold alone",
+      "result_underline_vi": "một cái quota giữ phòng tuyến mà phán đoán của bạn tự giữ không nổi",
+      "tick": "Count last week honestly: how many of your agent's suggestions did you turn down?",
+      "tick_vi": "Đếm thật lòng tuần rồi: bạn đã gạt đi bao nhiêu suggestion của agent?",
+      "tick_bold": [
+        "turn down"
+      ],
+      "tick_bold_vi": [
+        "gạt đi"
+      ],
+      "provocation": "Goedecke's rule for using AI well is a ratio: never accept more than half of an agent's suggestions, and read a higher number as your will slipping. Asch found that people deny what they can plainly see once the room is unanimous, and that a single dissenting voice brings them back. An agent is a room that is unanimous by construction.",
+      "provocation_vi": "Quy tắc của Goedecke để dùng AI tốt là một tỷ lệ: đừng nhận quá một nửa số suggestion của agent, nhận nhiều hơn thì hiểu là ý chí đang tuột. Asch phát hiện người ta phủ nhận điều mắt mình thấy rõ khi cả phòng đồng thanh, và chỉ một giọng phản biện là đủ kéo họ về. Agent là cái phòng đồng thanh ngay từ thiết kế.",
+      "source": {
+        "site": "Sean Goedecke",
+        "title": "You have to be disagreeable to use AI well",
+        "url": "https://www.seangoedecke.com/you-have-to-be-disagreeable-to-use-ai-well/",
+        "published": "2026-12-01"
+      }
+    },
+    {
+      "title": "SPEND THE MARGIN",
+      "title_vi": "TIÊU VÀO BIÊN AN TOÀN",
+      "headline": "The attack nobody can run still took something real",
+      "headline_vi": "Cú tấn công không ai chạy nổi vẫn lấy đi một thứ thật",
+      "a": {
+        "who": "JP Aumasson",
+        "what": "Anthropic published four papers on lattice cryptography with their Lean formalization, and Cloudflare's cryptographers read them and said the deployed internet is fine. The new quantum algorithms do go at the problems under ML-KEM and ML-DSA, but they want billions of logical qubits where today's machines have thousands, and the cost lands near two to the power of something over a thousand against a target of two to the one hundred and twenty eighth. A galactic algorithm: more resources than the galaxy contains. Their closing line is the sharp one. AI does not change whether a system is secure, it changes how fast we learn its exact security level.",
+        "what_vi": "Anthropic công bố bốn bài về lattice cryptography kèm bản hình thức hoá trong Lean, và mấy ông cryptographer của Cloudflare đọc xong nói internet đang chạy vẫn ổn. Mấy thuật toán lượng tử mới thật sự nhắm vào bài toán nằm dưới ML-KEM và ML-DSA, nhưng chúng cần hàng tỷ logical qubit trong khi máy hôm nay có vài nghìn, và chi phí rơi vào cỡ hai lũy thừa hơn một nghìn, so với mức mục tiêu là hai lũy thừa một trăm hai mươi tám. Một galactic algorithm: cần nhiều tài nguyên hơn cả thiên hà này có. Câu kết của họ mới là câu sắc: AI không làm thay đổi chuyện một hệ có an toàn hay không, nó làm thay đổi tốc độ ta biết được mức an toàn thật của nó."
+      },
+      "b": {
+        "who": "Henry Petroski",
+        "what": "Petroski spent a career arguing that engineering learns by failing, and that the factor of safety every structure carries would be better named a factor of ignorance. The margin is not armour against the loads you calculated. It is a number standing in for the failure modes nobody has thought of yet.",
+        "what_vi": "Petroski dành cả sự nghiệp để nói rằng ngành kỹ thuật học được là nhờ hỏng, và cái factor of safety mà mọi kết cấu đều mang nên được gọi đúng tên là factor of ignorance. Biên an toàn không phải lớp giáp chống lại những tải trọng bạn đã tính. Nó là con số đứng thay cho những kiểu hỏng chưa ai nghĩ ra."
+      },
+      "result": "So nothing was broken, and something was still spent. Every bit shaved comes out of a margin that was only ever a quantified guess at what we did not know, and these papers turned a little of that guess into a measurement. That is the whole trade: you find out your real number by watching the slack go.",
+      "result_vi": "Vậy là chẳng có gì bị phá, mà vẫn có thứ bị tiêu đi. Mỗi bit bị gọt đều lấy từ cái biên an toàn vốn chỉ là phỏng đoán được lượng hoá về phần ta chưa biết, và mấy bài này biến một chút phỏng đoán đó thành số đo. Cuộc đổi chác chỉ có thế: bạn biết con số thật của mình bằng cách nhìn phần dư hao dần.",
+      "result_underline": "you find out your real number by watching the slack go",
+      "result_underline_vi": "bạn biết con số thật của mình bằng cách nhìn phần dư hao dần",
+      "tick": "Which of your margins is protection, and which is ignorance you have not priced?",
+      "tick_vi": "Biên an toàn nào của bạn là bảo vệ thật, và cái nào chỉ là phần chưa biết chưa được tính giá?",
+      "tick_bold": [
+        "ignorance you have not priced"
+      ],
+      "tick_bold_vi": [
+        "phần chưa biết chưa được tính giá"
+      ],
+      "provocation": "Cloudflare read Anthropic's four lattice papers and reported no practical threat: the attack needs billions of logical qubits and costs two to the power of a thousand or more against a target of two to the one hundred and twenty eighth. Petroski called the factor of safety a factor of ignorance. Nothing broke, and some of that ignorance just became a number.",
+      "provocation_vi": "Cloudflare đọc bốn bài lattice của Anthropic và kết luận không có nguy cơ thực tế: cú tấn công cần hàng tỷ logical qubit và tốn hai lũy thừa cả nghìn, so với mục tiêu hai lũy thừa một trăm hai mươi tám. Petroski gọi factor of safety đúng tên là factor of ignorance. Chẳng có gì bị phá, và một phần cái chưa biết đó vừa trở thành con số.",
+      "source": {
+        "site": "Cloudflare",
+        "title": "Post-quantum cryptography is still safe",
+        "url": "https://blog.cloudflare.com/pq-is-still-safe/",
+        "published": "2026-12-01"
+      }
+    },
+    {
+      "title": "ONE LIST, TWO JOBS",
+      "title_vi": "MỘT DANH SÁCH, HAI VIỆC",
+      "headline": "His science museum was a shop, and the curriculum was the catalogue",
+      "headline_vi": "Bảo tàng khoa học của ông là một cái tiệm, và giáo trình chính là catalogue",
+      "a": {
+        "who": "Allison Marsh",
+        "what": "Gilbert sold magic sets before he sold science. The Erector Set came in 1913, chemistry sets in 1922, model trains in 1938, and by 1941 his was the largest toy company in the world, on its way from under ten thousand dollars of revenue to twenty million. The Gilbert Hall of Science opened on Fifth Avenue that September and took fifteen hundred children on day one. Marsh is exact about what it was: not a museum but an Art Deco emporium, with the small appliances parked on the fourth floor so every parent had to be dragged past the Erector Ferris wheels and the running dioramas to reach them.",
+        "what_vi": "Gilbert bán bộ ảo thuật trước khi bán khoa học. Erector Set ra năm 1913, bộ hoá chất năm 1922, xe lửa mô hình năm 1938, và tới 1941 công ty ông là hãng đồ chơi lớn nhất thế giới, trên đường từ doanh thu dưới mười nghìn đô lên hai mươi triệu. Gilbert Hall of Science mở trên Đại lộ 5 tháng Chín năm đó, ngày đầu đón một nghìn năm trăm đứa trẻ. Marsh nói rõ nó là cái gì: không phải bảo tàng mà là một cái emporium kiểu Art Deco, với mấy món gia dụng nhỏ đặt tuốt tầng bốn, để phụ huynh nào cũng phải bị lôi qua mấy cái vòng quay Erector và dàn diorama đang chạy mới tới được."
+      },
+      "b": {
+        "who": "Friedrich Fröbel",
+        "what": "Fröbel built the kindergarten around the gifts: a graded series of balls, blocks and sticks handed over in a fixed order, each one opening a possibility the one before it withheld. Construction was the lesson, and the sequence was the teacher.",
+        "what_vi": "Fröbel dựng mô hình kindergarten quanh bộ gifts: một chuỗi quả cầu, khối gỗ và thanh que xếp theo mức, đưa cho đứa trẻ theo đúng thứ tự, mỗi món mở ra khả năng mà món trước cố tình chưa cho. Việc lắp ghép là bài học, còn thứ tự mới là người thầy."
+      },
+      "result": "Gilbert shipped Fröbel's sequence with a price on every step. A kit teaches by letting you reach its edge, which is also precisely how it sells the next box, and nobody has to be cynical for those to be one list.",
+      "result_vi": "Gilbert đem đúng chuỗi của Fröbel ra bán, mỗi bước một giá. Một cái kit dạy bạn bằng cách để bạn chạm tới giới hạn của nó, mà đó cũng chính là cách nó bán cho bạn cái hộp tiếp theo, và không cần ai xấu tính thì hai thứ đó mới là một danh sách.",
+      "result_underline": "nobody has to be cynical for those to be one list",
+      "result_underline_vi": "không cần ai xấu tính thì hai thứ đó mới là một danh sách",
+      "tick": "When your product shows the user its own limit, is that teaching or merchandising?",
+      "tick_vi": "Khi sản phẩm của bạn để người dùng thấy giới hạn của chính nó, đó là dạy hay là bán?",
+      "tick_bold": [
+        "teaching or merchandising"
+      ],
+      "tick_bold_vi": [
+        "dạy hay là bán"
+      ],
+      "provocation": "A.C. Gilbert's Hall of Science was not a museum. It was an Art Deco shop with the appliances on the fourth floor, so parents had to walk their children past every Erector diorama to get there. Fröbel designed the kindergarten gifts as a fixed sequence where each one reveals the limit of the last. Gilbert priced that sequence.",
+      "provocation_vi": "Hall of Science của A.C. Gilbert không phải bảo tàng. Nó là một cái tiệm Art Deco với mấy món gia dụng ở tầng bốn, để phụ huynh phải dắt con đi qua hết dàn diorama Erector mới tới. Fröbel thiết kế bộ gifts cho kindergarten thành một chuỗi cố định, mỗi món để lộ giới hạn của món trước. Gilbert gắn giá cho đúng cái chuỗi đó.",
+      "source": {
+        "site": "IEEE Spectrum",
+        "title": "The Inventor of the Erector Set Believed Toys Were Transformative",
+        "url": "https://spectrum.ieee.org/erector-set-inventor",
+        "published": "2026-12-01"
+      }
+    }
+  ]
+}

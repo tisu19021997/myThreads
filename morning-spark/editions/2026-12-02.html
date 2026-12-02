@@ -1,0 +1,88 @@
+<!DOCTYPE html><html lang="en" data-lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Morning Spark — Dec 2</title><style>
+:root{--paper:#EFEDE7;--ink:#1A1A18;--muted:#8C887E;--hair:#D6D3C9;--accent:#FF4A00;--card:#F6F5F1}
+*{box-sizing:border-box;margin:0;padding:0}html{-webkit-text-size-adjust:100%}
+body{background:var(--paper);color:var(--ink);font-family:"Helvetica Neue",Helvetica,Arial,-apple-system,system-ui,sans-serif;line-height:1.5;-webkit-font-smoothing:antialiased;padding:0 0 76px}
+.wrap{max-width:640px;margin:0 auto;padding:0 24px}
+.label{font-family:ui-monospace,"SF Mono","JetBrains Mono",Menlo,monospace;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+header{padding:32px 0 0}.brandrow{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.brand{font-weight:800;font-size:15px;letter-spacing:.01em;text-transform:uppercase}.brand .d{color:var(--accent)}
+.endrow{display:flex;align-items:center;gap:12px}
+.langs{display:flex;border:1px solid var(--hair);border-radius:2px;overflow:hidden}
+.langs button{font-family:ui-monospace,"SF Mono",Menlo,monospace;font-size:11px;letter-spacing:.12em;text-transform:uppercase;padding:5px 9px;background:transparent;color:var(--muted);border:0;cursor:pointer;line-height:1}
+.langs button+button{border-left:1px solid var(--hair)}
+.langs button[aria-pressed="true"]{background:var(--ink);color:var(--paper)}
+.langs button:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
+.meta{margin-top:7px}.bar{height:5px;background:var(--ink);margin-top:16px;position:relative}
+.bar::after{content:"";position:absolute;left:0;top:0;height:100%;width:36%;background:var(--accent)}
+.intro{padding:20px 0 4px}.intro .label{color:var(--ink)}
+.spark{padding:34px 0;border-top:1px solid var(--hair)}.spark:first-of-type{border-top:none}
+.snum{display:flex;align-items:baseline;gap:13px;margin-bottom:16px}
+.snum .n{font-family:ui-monospace,Menlo,monospace;font-size:13px;font-weight:700;color:var(--accent)}
+.snum .t{font-family:ui-monospace,Menlo,monospace;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+.eq .term{padding:12px 0;border-top:1px solid var(--hair)}.eq .term:first-child{border-top:none}
+.eq .who{font-family:ui-monospace,Menlo,monospace;font-size:12px;letter-spacing:.14em;text-transform:uppercase}
+.eq .what{font-size:17px;margin-top:4px;color:#3a3934;line-height:1.5}
+.eq .op{font-family:ui-monospace,Menlo,monospace;font-size:19px;font-weight:700;color:var(--accent);padding:6px 0}
+.result{margin-top:14px;padding-top:18px;border-top:3px solid var(--ink)}
+.result .r{font-size:clamp(20px,5vw,25px);line-height:1.32;font-weight:700;letter-spacing:-.01em}
+.result .r u{text-decoration:none;background:linear-gradient(180deg,transparent 60%,rgba(255,74,0,.28) 60%)}
+.tickline{margin-top:20px;padding:14px 0 4px 18px;border-left:3px solid var(--accent)}
+.tickline .label{color:var(--accent);display:block;margin-bottom:7px}
+.tickline p{font-size:17px;line-height:1.5;font-weight:500}.tickline p b{font-weight:800}
+.src-link{font-family:ui-monospace,Menlo,monospace;font-size:11px;letter-spacing:.06em;margin-top:16px}
+.src-link a{color:var(--accent);text-decoration:none}.src-link a:hover{text-decoration:underline}
+.ednav{display:flex;align-items:stretch;gap:8px;margin-top:26px;padding-top:20px;border-top:1px solid var(--hair)}
+.ednav .pn,.ednav .all{font-family:ui-monospace,'SF Mono',Menlo,monospace;font-size:11px;letter-spacing:.1em;text-transform:uppercase;text-decoration:none;border:1px solid var(--hair);padding:10px 12px;color:var(--ink);display:flex;align-items:center;gap:9px;line-height:1.5}
+.ednav .all{flex:1;justify-content:center;color:var(--muted)}
+.ednav .next{flex-direction:row-reverse}
+.ednav .ar{color:var(--accent);font-size:14px}
+.ednav .dt{color:var(--muted);letter-spacing:.06em}
+.ednav [data-l="vi"]{text-transform:none;letter-spacing:.01em;font-family:"Helvetica Neue",Helvetica,Arial,-apple-system,system-ui,sans-serif;font-size:12px}
+.ednav a:hover{border-color:var(--accent)}.ednav a:hover .dt{color:var(--ink)}
+.ednav .off{opacity:.3;padding:10px 12px;border:1px solid var(--hair);color:var(--muted)}
+footer{padding-top:30px;border-top:1px solid var(--hair);margin-top:8px}footer .label{line-height:1.9}footer a{color:var(--muted);text-decoration:underline}
+[data-l]{display:none}
+:root[data-lang="en"] [data-l="en"],:root[data-lang="vi"] [data-l="vi"]{display:inline}
+</style></head><body><div class="wrap">
+<header><div class="brandrow"><div class="brand">Morning Spark<span class="d">.</span></div>
+<div class="endrow"><div class="langs"><button type="button" data-set="en" aria-pressed="true">EN</button><button type="button" data-set="vi" aria-pressed="false">VI</button></div><div class="label">Ed. 104</div></div></div>
+<div class="meta label">Wednesday, December 2, 2026 &nbsp;/&nbsp; <span data-l="en">three collisions</span><span data-l="vi">ba va chạm</span></div><div class="bar"></div></header>
+<div class="intro"><span class="label"><span data-l="en">Signal over noise — three ideas to carry today</span><span data-l="vi">Tín hiệu thay vì tiếng ồn — ba ý tưởng mang theo hôm nay</span></span></div>
+<div class="spark"><div class="snum"><span class="n">01</span><span class="t"><span data-l="en">THE HALF YOU REJECT</span><span data-l="vi">NỬA PHẢI GẠT ĐI</span></span></div>
+<div class="eq"><div class="term"><div class="who">Sean Goedecke</div><div class="what"><span data-l="en">Goedecke&#x27;s model for an LLM is the palantir: always accurate, and it still broke Saruman and Denethor, while Aragorn held it through will rather than intelligence. Models know more than you and take an authoritative air on everything, so using one well is a sustained act of disagreement, and that takes ego. His rule is a ratio. Never accept more than half an agent&#x27;s suggestions, and read a higher number as your will slipping. He runs every post through several models, and about eight in ten go out still carrying a point the models were begging him to change. You are the one with skin in the game, so whether the model is happy with the answer is not the question.</span><span data-l="vi">Với Goedecke, LLM giống cái palantir: luôn chính xác, mà vẫn bẻ gãy Saruman và Denethor, còn Aragorn giữ được nó nhờ ý chí chứ không nhờ thông minh hơn. Model biết nhiều hơn bạn và lên giọng chuyên gia về mọi thứ, nên dùng nó tốt là liên tục phản biện, và việc đó cần cái ego. Quy tắc của anh là một tỷ lệ: đừng nhận quá một nửa số suggestion của agent, nhận nhiều hơn thì hiểu là ý chí đang tuột. Anh đẩy mọi bài qua vài model, và khoảng tám trên mười bài đăng lên vẫn giữ nguyên cái điểm mà model năn nỉ anh sửa. Bạn là người chịu trách nhiệm cuối, nên model có hài lòng với đáp án hay không thì không phải chuyện đáng hỏi.</span></div></div>
+<div class="op">+</div><div class="term"><div class="who">Solomon Asch</div><div class="what"><span data-l="en">Asch put one real subject in a room of confederates and asked which line was longer. The answer was obvious, the group was unanimous and wrong, and most subjects went along with it at least once. What brought independent judgement back was not more evidence. It was one other person in the room saying the true thing out loud.</span><span data-l="vi">Asch đặt một người thật vào phòng toàn người đóng vai, rồi hỏi đoạn thẳng nào dài hơn. Câu trả lời hiển nhiên, cả nhóm đồng thanh và sai, và phần lớn người thật ít nhất một lần cũng theo nhóm. Thứ kéo họ về lại phán đoán độc lập không phải thêm bằng chứng. Chỉ cần một người khác trong phòng nói thẳng ra điều đúng.</span></div></div>
+<div class="op">=</div><div class="result"><div class="r"><span data-l="en">Asch&#x27;s rescue was an ally, and an agent is a room arranged so there is none: one voice, unanimous by construction, fluent at every turn and never tired. The fifty per cent is not modesty. It is the ally you have to install yourself, <u>a quota holding the line your judgement cannot hold alone</u>.</span><span data-l="vi">Cứu cánh trong thí nghiệm Asch là một người đồng minh, còn agent là cái phòng được dựng sao cho không có ai: một giọng duy nhất, đồng thuận ngay từ cấu tạo, lúc nào cũng trôi chảy và không bao giờ mỏi. Con số năm mươi phần trăm không phải sự khiêm tốn. Đó là người đồng minh bạn phải tự dựng lên, <u>một cái quota giữ phòng tuyến mà phán đoán của bạn tự giữ không nổi</u>.</span></div></div></div>
+<div class="tickline"><span class="label"><span data-l="en">The tick</span><span data-l="vi">Câu hỏi trong ngày</span></span><p><span data-l="en">Count last week honestly: how many of your agent&#x27;s suggestions did you <b>turn down</b>?</span><span data-l="vi">Đếm thật lòng tuần rồi: bạn đã <b>gạt đi</b> bao nhiêu suggestion của agent?</span></p></div>
+<div class="src-link"><a href="https://www.seangoedecke.com/you-have-to-be-disagreeable-to-use-ai-well/" target="_blank" rel="noopener">Sean Goedecke — You have to be disagreeable to use AI well &rarr;</a></div></div>
+<div class="spark"><div class="snum"><span class="n">02</span><span class="t"><span data-l="en">SPEND THE MARGIN</span><span data-l="vi">TIÊU VÀO BIÊN AN TOÀN</span></span></div>
+<div class="eq"><div class="term"><div class="who">JP Aumasson</div><div class="what"><span data-l="en">Anthropic published four papers on lattice cryptography with their Lean formalization, and Cloudflare&#x27;s cryptographers read them and said the deployed internet is fine. The new quantum algorithms do go at the problems under ML-KEM and ML-DSA, but they want billions of logical qubits where today&#x27;s machines have thousands, and the cost lands near two to the power of something over a thousand against a target of two to the one hundred and twenty eighth. A galactic algorithm: more resources than the galaxy contains. Their closing line is the sharp one. AI does not change whether a system is secure, it changes how fast we learn its exact security level.</span><span data-l="vi">Anthropic công bố bốn bài về lattice cryptography kèm bản hình thức hoá trong Lean, và mấy ông cryptographer của Cloudflare đọc xong nói internet đang chạy vẫn ổn. Mấy thuật toán lượng tử mới thật sự nhắm vào bài toán nằm dưới ML-KEM và ML-DSA, nhưng chúng cần hàng tỷ logical qubit trong khi máy hôm nay có vài nghìn, và chi phí rơi vào cỡ hai lũy thừa hơn một nghìn, so với mức mục tiêu là hai lũy thừa một trăm hai mươi tám. Một galactic algorithm: cần nhiều tài nguyên hơn cả thiên hà này có. Câu kết của họ mới là câu sắc: AI không làm thay đổi chuyện một hệ có an toàn hay không, nó làm thay đổi tốc độ ta biết được mức an toàn thật của nó.</span></div></div>
+<div class="op">+</div><div class="term"><div class="who">Henry Petroski</div><div class="what"><span data-l="en">Petroski spent a career arguing that engineering learns by failing, and that the factor of safety every structure carries would be better named a factor of ignorance. The margin is not armour against the loads you calculated. It is a number standing in for the failure modes nobody has thought of yet.</span><span data-l="vi">Petroski dành cả sự nghiệp để nói rằng ngành kỹ thuật học được là nhờ hỏng, và cái factor of safety mà mọi kết cấu đều mang nên được gọi đúng tên là factor of ignorance. Biên an toàn không phải lớp giáp chống lại những tải trọng bạn đã tính. Nó là con số đứng thay cho những kiểu hỏng chưa ai nghĩ ra.</span></div></div>
+<div class="op">=</div><div class="result"><div class="r"><span data-l="en">So nothing was broken, and something was still spent. Every bit shaved comes out of a margin that was only ever a quantified guess at what we did not know, and these papers turned a little of that guess into a measurement. That is the whole trade: <u>you find out your real number by watching the slack go</u>.</span><span data-l="vi">Vậy là chẳng có gì bị phá, mà vẫn có thứ bị tiêu đi. Mỗi bit bị gọt đều lấy từ cái biên an toàn vốn chỉ là phỏng đoán được lượng hoá về phần ta chưa biết, và mấy bài này biến một chút phỏng đoán đó thành số đo. Cuộc đổi chác chỉ có thế: <u>bạn biết con số thật của mình bằng cách nhìn phần dư hao dần</u>.</span></div></div></div>
+<div class="tickline"><span class="label"><span data-l="en">The tick</span><span data-l="vi">Câu hỏi trong ngày</span></span><p><span data-l="en">Which of your margins is protection, and which is <b>ignorance you have not priced</b>?</span><span data-l="vi">Biên an toàn nào của bạn là bảo vệ thật, và cái nào chỉ là <b>phần chưa biết chưa được tính giá</b>?</span></p></div>
+<div class="src-link"><a href="https://blog.cloudflare.com/pq-is-still-safe/" target="_blank" rel="noopener">Cloudflare — Post-quantum cryptography is still safe &rarr;</a></div></div>
+<div class="spark"><div class="snum"><span class="n">03</span><span class="t"><span data-l="en">ONE LIST, TWO JOBS</span><span data-l="vi">MỘT DANH SÁCH, HAI VIỆC</span></span></div>
+<div class="eq"><div class="term"><div class="who">Allison Marsh</div><div class="what"><span data-l="en">Gilbert sold magic sets before he sold science. The Erector Set came in 1913, chemistry sets in 1922, model trains in 1938, and by 1941 his was the largest toy company in the world, on its way from under ten thousand dollars of revenue to twenty million. The Gilbert Hall of Science opened on Fifth Avenue that September and took fifteen hundred children on day one. Marsh is exact about what it was: not a museum but an Art Deco emporium, with the small appliances parked on the fourth floor so every parent had to be dragged past the Erector Ferris wheels and the running dioramas to reach them.</span><span data-l="vi">Gilbert bán bộ ảo thuật trước khi bán khoa học. Erector Set ra năm 1913, bộ hoá chất năm 1922, xe lửa mô hình năm 1938, và tới 1941 công ty ông là hãng đồ chơi lớn nhất thế giới, trên đường từ doanh thu dưới mười nghìn đô lên hai mươi triệu. Gilbert Hall of Science mở trên Đại lộ 5 tháng Chín năm đó, ngày đầu đón một nghìn năm trăm đứa trẻ. Marsh nói rõ nó là cái gì: không phải bảo tàng mà là một cái emporium kiểu Art Deco, với mấy món gia dụng nhỏ đặt tuốt tầng bốn, để phụ huynh nào cũng phải bị lôi qua mấy cái vòng quay Erector và dàn diorama đang chạy mới tới được.</span></div></div>
+<div class="op">+</div><div class="term"><div class="who">Friedrich Fröbel</div><div class="what"><span data-l="en">Fröbel built the kindergarten around the gifts: a graded series of balls, blocks and sticks handed over in a fixed order, each one opening a possibility the one before it withheld. Construction was the lesson, and the sequence was the teacher.</span><span data-l="vi">Fröbel dựng mô hình kindergarten quanh bộ gifts: một chuỗi quả cầu, khối gỗ và thanh que xếp theo mức, đưa cho đứa trẻ theo đúng thứ tự, mỗi món mở ra khả năng mà món trước cố tình chưa cho. Việc lắp ghép là bài học, còn thứ tự mới là người thầy.</span></div></div>
+<div class="op">=</div><div class="result"><div class="r"><span data-l="en">Gilbert shipped Fröbel&#x27;s sequence with a price on every step. A kit teaches by letting you reach its edge, which is also precisely how it sells the next box, and <u>nobody has to be cynical for those to be one list</u>.</span><span data-l="vi">Gilbert đem đúng chuỗi của Fröbel ra bán, mỗi bước một giá. Một cái kit dạy bạn bằng cách để bạn chạm tới giới hạn của nó, mà đó cũng chính là cách nó bán cho bạn cái hộp tiếp theo, và <u>không cần ai xấu tính thì hai thứ đó mới là một danh sách</u>.</span></div></div></div>
+<div class="tickline"><span class="label"><span data-l="en">The tick</span><span data-l="vi">Câu hỏi trong ngày</span></span><p><span data-l="en">When your product shows the user its own limit, is that <b>teaching or merchandising</b>?</span><span data-l="vi">Khi sản phẩm của bạn để người dùng thấy giới hạn của chính nó, đó là <b>dạy hay là bán</b>?</span></p></div>
+<div class="src-link"><a href="https://spectrum.ieee.org/erector-set-inventor" target="_blank" rel="noopener">IEEE Spectrum — The Inventor of the Erector Set Believed Toys Were Transformative &rarr;</a></div></div>
+<nav class="ednav"><a class="pn prev" href="2026-12-01.html"><span class="ar">&larr;</span><span class="dt"><span data-l="en">Previous</span><span data-l="vi">Hôm trước</span><br>2026-12-01</span></a><a class="all" href="../../index.html"><span data-l="en">All threads</span><span data-l="vi">Tất cả</span></a><span class="pn off">&rarr;</span></nav>
+<footer><div class="label"><span data-l="en">Today: Sean Goedecke / Solomon Asch / JP Aumasson / Henry Petroski / Allison Marsh / Friedrich Fröbel<br>Morning Spark — curated from twelve minds worth listening to.</span><span data-l="vi">Hôm nay: Sean Goedecke / Solomon Asch / JP Aumasson / Henry Petroski / Allison Marsh / Friedrich Fröbel<br>Morning Spark — chắt lọc từ mười hai cái đầu đáng nghe.</span></div></footer>
+</div>
+<script>
+(function(){
+  var root=document.documentElement,btns=document.querySelectorAll(".langs button"),KEY="ms-lang";
+  function apply(l){
+    root.setAttribute("data-lang",l);root.setAttribute("lang",l);
+    for(var i=0;i<btns.length;i++){btns[i].setAttribute("aria-pressed",btns[i].getAttribute("data-set")===l?"true":"false")}
+    try{localStorage.setItem(KEY,l)}catch(e){}
+  }
+  for(var i=0;i<btns.length;i++){
+    btns[i].addEventListener("click",function(){apply(this.getAttribute("data-set"))})
+  }
+  var saved=null;try{saved=localStorage.getItem(KEY)}catch(e){}
+  var guess=(navigator.language||"").toLowerCase().indexOf("vi")===0?"vi":"en";
+  apply(saved==="vi"||saved==="en"?saved:guess);
+})();
+</script>
+</body></html>

@@ -1,0 +1,22 @@
+Morning Spark · Wednesday, December 2 · Ed. 104
+Three cards where the gap was the design, not the shortfall.
+
+─────────────────
+01 · Never accept more than half of what the model hands you
+Sean Goedecke × Solomon Asch
+Goedecke's rule for using AI well is a ratio: never accept more than half of an agent's suggestions, and read a higher number as your will slipping. Asch found that people deny what they can plainly see once the room is unanimous, and that a single dissenting voice brings them back. An agent is a room that is unanimous by construction.
+→ https://www.seangoedecke.com/you-have-to-be-disagreeable-to-use-ai-well/
+
+─────────────────
+02 · The attack nobody can run still took something real
+JP Aumasson × Henry Petroski
+Cloudflare read Anthropic's four lattice papers and reported no practical threat: the attack needs billions of logical qubits and costs two to the power of a thousand or more against a target of two to the one hundred and twenty eighth. Petroski called the factor of safety a factor of ignorance. Nothing broke, and some of that ignorance just became a number.
+→ https://blog.cloudflare.com/pq-is-still-safe/
+
+─────────────────
+03 · His science museum was a shop, and the curriculum was the catalogue
+Allison Marsh × Friedrich Fröbel
+A.C. Gilbert's Hall of Science was not a museum. It was an Art Deco shop with the appliances on the fourth floor, so parents had to walk their children past every Erector diorama to get there. Fröbel designed the kindergarten gifts as a fixed sequence where each one reveals the limit of the last. Gilbert priced that sequence.
+→ https://spectrum.ieee.org/erector-set-inventor
+
+Full styled card → open the session.
