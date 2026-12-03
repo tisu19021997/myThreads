@@ -1,0 +1,22 @@
+Morning Spark · Thursday, December 3 · Ed. 105
+Reliability lives in three places: eyes, geometry, a second source.
+
+─────────────────
+01 · The model nobody uses is the model nobody checked
+Dwarkesh Patel × Jane Jacobs
+Dario Amodei proposed a 60 to 90 day waiting period before a new model may help build its successor. Dwarkesh Patel would start that clock only once the model is publicly deployed, because real users are the only alignment eval that exists. Jane Jacobs argued a street is kept safe by the unpaid attention of the people using it, not by patrols. An internal-only model is a street with no shops on it.
+→ https://www.dwarkesh.com/p/no-internal-external-gap
+
+─────────────────
+02 · Michigan deleted the left turn and the crashes went with it
+Lalita Chemello × Shigeo Shingo
+A Michigan Left forbids the left turn outright: you go right, cross the median at a U-turn, and come back. The FHWA measures 54 per cent fewer fatal crashes and injuries, with throughput up 30 per cent. Shingo's poka-yoke says a recurring error is a fixture problem, never an attention problem. Nobody in Michigan got more careful. The dangerous move stopped being available.
+→ https://www.jalopnik.com/2329199/highway-michigan-left-turn-crashes-median-u-turn/
+
+─────────────────
+03 · Two unreliable sources, one reliable grid
+Casey Crownhart × Harry Markowitz
+Ember simulated ten years of hourly weather and found wind, solar and storage clear 100 dollars a megawatt-hour for three quarters of the world's population, with a tenth of demand left to a dispatchable source. Wind peaks in winter, when solar bottoms out. Markowitz showed in 1952 that portfolio risk lives in covariance, not in the parts. Nothing became more reliable. The two stopped failing at the same hour.
+→ https://www.technologyreview.com/2026/12/02/1150434/wind-and-solar-combo/
+
+Full styled card → open the session.
