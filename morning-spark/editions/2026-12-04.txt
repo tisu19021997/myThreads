@@ -1,0 +1,22 @@
+Morning Spark · Friday, December 4 · Ed. 106
+Cost, clause, licence: the load-bearing design nobody draws.
+
+─────────────────
+01 · Amazon's six-pager was a tollbooth, not a document
+Gergely Orosz × Michael Spence
+Amazon meetings opened with thirty minutes of silence while everyone read a printed six-pager. A former principal engineer says that stopped the moment a model could write one, and colleagues now tag documents AI;DR. Michael Spence showed a signal only sorts people when it is expensive to send. The six-pager was a tollbooth, and AI paid the toll for everyone.
+→ https://blog.pragmaticengineer.com/the-pulse-is-amazons-writing-culture-collapsing-because-of-ai/
+
+─────────────────
+02 · The EU wrote one sentence and the battery got tougher
+Maya Posch × Victor Papanek
+The EU will soon require that an end user can replace a device battery without special tools, solvents or heat. Nintendo's revised EU Switch 2 scores 5 out of 10 on repairability instead of 3, and its pouch cell has become a hard-shelled pack that is harder to puncture. Nothing else about the console changed. Victor Papanek wanted designers to carry that duty as conscience. A clause got it engineered; conscience did not generalise.
+→ https://hackaday.com/2026/12/03/looking-at-the-revised-switch-2-the-eu-forced-on-nintendo/
+
+─────────────────
+03 · The dish has a thousand paths and one switch
+Corinne Cath × Paul Baran
+Satellite internet is sold as shutdown-proof, but Bangladesh licensed Starlink on condition the traffic passes through gateways on its own soil, and SpaceX has disabled terminals in Myanmar and throttled them in Ukraine. Paul Baran's distributed network survived attack through redundant paths. A dish has every path and one permission, and the kill switch moved there.
+→ https://restofworld.org/2026/satellite-internet-starlink-shutdown/
+
+Full styled card → open the session.
